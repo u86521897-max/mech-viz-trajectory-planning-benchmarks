@@ -1,0 +1,32 @@
+{
+    "comm_setting": {
+        "communication_type": 0,
+        "interface": {
+            "auto_open": false,
+            "capture_complete_timeout": 10,
+            "custom_euler": "sxyz",
+            "endian": "<",
+            "host_ip": "0.0.0.0",
+            "host_ports": [
+                50000
+            ],
+            "interface_format": "HEX",
+            "interface_name": "TCP Server",
+            "is_right_handed": true,
+            "max_pose_count_per_send": 20,
+            "vision_timeout": 10,
+            "viz_timeout": 10,
+            "wait_for_capture_complete": false
+        },
+        "robot_server": {
+            "ip": ""
+        }
+    },
+    "robot_type": "ABB_IRB_4600_40_2_55",
+    "timestamp": "2026-05-26 11:49:19",
+    "version": "2",
+    "vis_projects": {
+        "vision_hub_locating": 1
+    },
+    "viz_project": "project"
+}

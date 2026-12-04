@@ -1,0 +1,10 @@
+# Vendor model packages are present for local review.
+datasets/**/*.mrob
+datasets/**/*.3dpkg
+
+# Local configuration and run artifacts.
+.env
+*.local.json
+*.log
+*.pending
+__pycache__/
